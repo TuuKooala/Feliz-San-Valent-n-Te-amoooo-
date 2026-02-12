@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Marck Script', serif
+}
+
+body {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffebf2;
+    margin: 0;
+    height: 100vh;
+    position: relative;
+     font-family: 'Marck Script', serif
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 20px;
+    max-width: 500px;
+    margin: 20px;
+    position: absolute;
+    z-index: 10;
+
+}
+
+.container .tenor-gif-embed {
+    display: flex;
+    max-width: 300px;
+}
+
+.container .btn {
+    display: flex;
+    gap: 25px;
+}
+
+.btn a {
+    text-decoration: none;
+    color: #111;
+    background: #fff;
+    padding: 10px 25px;
+    border-radius: 8px;
+    box-shadow: 0.5rem 1rem 3rem hsl(0, 0, 0,0.3);
+    border: 1px solid;
+    border-color: darkmagenta;
+}
+
+
+.derecha {
+    position: absolute;
+  width: 50%;
+  height: 50%;
+  background-size: cover;
+  background-position: center;
+  top: 0;
+  left: 0;
+  background-image: url("./images/Foto-juntos.jpeg");
+  z-index: 1;
+}
+
+.izquierda {
+    position: absolute;
+  width: 50%;
+  height: 50%;
+  background-size: cover;
+  background-position: center;
+  bottom: 0;
+  right: 0;
+  background-image: url("./images/Foto-juntos2.jpeg");
+  background-size: cover;
+  background-position: cover;
+  z-index: 1;
+}
+
+.enlace-carta {
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    z-index: 20;
+
+    background-color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.enlace-carta a {
+    text-decoration: none;
+    color: #8a2be2;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+
+@media screen and (max-width:400px) {
+    .contenedor {
+        width: 300px;
+    }
+
+    .sobre {
+        width: 300px;
+        height: 250px;
+    }
+
+    .sobre::before {
+        border-top:150px solid var(--solapa-sobre) ;
+        border-right: 150px solid transparent;
+        border-left: 150px solid transparent;
+    }
+}
